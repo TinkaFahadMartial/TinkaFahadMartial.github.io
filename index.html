@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tinka Fahad</title>
+<meta name="description" content="Tinka Fahad was an Uber driver for eight years, then founded Tinka, a ride service on Android and iPhone. Apps, data science, AI and business.">
+<meta property="og:title" content="Tinka Fahad: I was an Uber driver. Then I became the competition.">
+<meta property="og:image" content="https://tinkafahadmartial.github.io/img/site.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#0088ff;--deep:#06254a;--ink:#0d1b2a;--soft:#46566a;--sun:#ffc933;--pale:#eaf4ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+h1,h2,h3{font-family:Archivo,"Arial Black",sans-serif;font-stretch:112%;font-weight:800;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,64px)}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:22px;line-height:1.2}
+p{margin:0;max-width:66ch}a{color:inherit}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.band{padding:clamp(44px,6vw,88px) max(5vw,18px)}
+.in{max-width:1200px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none;background:var(--sun);color:var(--deep)}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:hover{filter:brightness(1.07)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* hero */
+.hero{background:var(--blue);color:#fff;padding-top:22px;padding-bottom:0;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;font-weight:600}
+nav b{font:800 20px Archivo,sans-serif;margin-right:auto}nav a{text-decoration:none;padding:8px 0}nav a:hover{text-decoration:underline}
+.hg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:end;margin-top:clamp(28px,4vw,56px)}
+.hg>div:first-child{align-self:center;padding-bottom:clamp(36px,5vw,72px)}
+.hero p{font-size:20px;margin:20px 0 28px;max-width:36em}
+.stage{position:relative;height:clamp(380px,42vw,560px)}
+.ph{position:absolute;border-radius:30px;border:8px solid #0b1522;background:#0b1522;overflow:hidden;box-shadow:0 18px 0 -6px #006fd1}
+.ph img{border-radius:22px;width:100%}
+.p1{width:min(270px,56%);right:4%;top:0}.p2{width:min(230px,48%);left:0;top:19%}
+.car{position:absolute;width:54%;left:20%;bottom:14px}
+/* numbers */
+.num{background:var(--deep);color:#fff;padding-block:34px}
+.num .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.num b{display:block;font:800 clamp(26px,3vw,40px)/1.1 Archivo,sans-serif;color:var(--sun)}
+/* do */
+.do{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:36px}
+.do p{color:var(--soft);margin-top:8px}
+/* case */
+.case{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(40px,5vw,72px)}
+.case:nth-of-type(even) .pic{order:2}
+.case p{margin-top:12px}.case ul{margin:14px 0 0;padding-left:20px}.case li{margin:6px 0}
+.pic{position:relative;display:block}a.pic>img{transition:transform .2s}a.pic:hover>img:first-child{transform:translateY(-4px)}.l a:hover{color:var(--deep)}.pic>img{border-radius:10px;width:100%}
+.pic .m{position:absolute;width:25%;right:-10px;bottom:-26px;border:5px solid #111;border-radius:18px}
+.t{color:var(--soft);font-size:15px}.l{font-weight:700;color:#0066c4}
+.l a{margin-right:18px}
+.pale{background:var(--pale)}
+.ads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;align-items:center;margin-top:34px}
+.ads img{border-radius:8px}
+.how{background:var(--deep);color:#fff}.how .do p{color:#c6d8ec}
+.go{background:var(--blue);color:#fff}.go p{font-size:20px;margin-top:16px;max-width:44em}
+.duo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:center}.duo>img{border-radius:10px;width:100%}@media(max-width:820px){.duo{grid-template-columns:minmax(0,1fr)}}
+.end{background:var(--sun);color:var(--deep)}.end .btn{background:var(--deep);color:#fff}.end p{font-size:20px;margin:14px 0 26px}
+@media(max-width:820px){.hg,.case{grid-template-columns:minmax(0,1fr)}.case:nth-of-type(even) .pic{order:0}.do,.num .in,.ads{grid-template-columns:repeat(2,minmax(0,1fr))}.hg>div:first-child{padding-bottom:0}.stage{height:440px;max-width:440px}.pic .m{right:6px}}
+@media(max-width:560px){.do{grid-template-columns:minmax(0,1fr)}.stage{height:400px}}
+.lead{font-size:20px;margin-top:16px;max-width:44em}
+.steps{list-style:none;counter-reset:s;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px}
+.steps li{counter-increment:s;border-top:4px solid var(--blue);padding-top:14px;color:var(--soft)}
+.steps li::before{content:counter(s);display:block;font:800 30px/1 Archivo,sans-serif;color:var(--blue);margin-bottom:10px}
+.steps b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin:40px 0 56px}.two p{margin-top:10px}
+.bars{margin-top:24px}.bars>div{margin-bottom:14px}.bars span{display:flex;justify-content:space-between;font-weight:700}
+.bars i{display:block;height:28px;border-radius:5px;background:#7fb2e2}.bars>div:first-child i{background:var(--blue)}
+.sub{font-size:26px;margin-top:60px}.sub+.do{margin-top:22px}.study{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px 24px;margin:22px 0 0}.study dt{font-weight:700}.study dd{margin:0;color:var(--soft)}@media(max-width:560px){.study{grid-template-columns:minmax(0,1fr);gap:4px}.study dd{margin-bottom:12px}}
+.tools{margin-top:36px;color:#c6d8ec;font-weight:600}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero band"><div class="in">
+<nav><b>Tinka Fahad</b><a href="#start">From nothing</a><a href="#work">Work</a><a href="#data">Data and AI</a><a href="#contact">Contact</a></nav>
+<div class="hg"><div>
+<h1>I was an Uber driver. Then I became the competition.</h1>
+<p>After eight years behind the wheel, I founded Tinka, a ride service now live on Android and iPhone. Uber has since left Uganda. Tinka is still growing. I build the products, work the data and win the customers.</p>
+<div class="row"><a class="btn" href="#work">See the work</a><a class="btn o" href="https://play.google.com/store/apps/details?id=com.tinkauser.user" target="_blank" rel="noopener">Tinka on Google Play</a></div>
+</div>
+<div class="stage"><div class="ph p1"><img src="img/app-booking.jpg" alt="Tinka rider app showing car and motorcycle prices for a trip"></div><div class="ph p2"><img src="img/app-driver.jpg" alt="Tinka driver app showing a trip request on the map"></div><img class="car" src="img/car.webp" alt="Blue Tinka car"></div>
+</div></div></header>
+
+<section class="num band"><div class="in">
+<div><b>Live</b>on Google Play and the App Store</div>
+<div><b>Nationwide</b>built to serve every part of Uganda</div>
+<div><b>90% lower</b>Google Cloud bill after I reworked maps and logins</div>
+<div><b>Growing</b>with thousands of riders and drivers</div>
+</div></section>
+
+<section class="band" id="start"><div class="in">
+<h2>I start products from nothing</h2>
+<p class="lead">Tinka began as an idea I had while driving. I turned it into a registered company with apps, drivers, passengers and payments. I can do the same for your idea.</p>
+<ol class="steps">
+<li><b>Find the real problem</b>Eight years of driving showed me what passengers and drivers needed.</li>
+<li><b>Set up the business</b>Company registration, pricing, driver rules, contracts and suppliers.</li>
+<li><b>Build and release</b>Rider and driver apps, an admin system, a website and payments.</li>
+<li><b>Win the first customers</b>Brand, field teams, television and social media.</li>
+<li><b>Keep improving</b>Support, data, lower running costs and regular releases.</li>
+</ol></div></section>
+
+<section class="band pale" id="do"><div class="in">
+<h2>One person for the whole job</h2>
+<div class="do">
+<div><h3>Mobile apps</h3><p>Flutter apps for Android and iPhone, from fixes and new features to store approval and updates.</p></div>
+<div><h3>Websites and shops</h3><p>Fast, good-looking sites that work well on a phone and lead visitors to buy, book or message.</p></div>
+<div><h3>Systems behind the screen</h3><p>Laravel, .NET and Node back ends, databases, admin panels, payments and WhatsApp.</p></div>
+<div><h3>Data science and AI</h3><p>Prediction models, statistics, dashboards and AI features inside live apps.</p></div>
+<div><h3>Connected devices</h3><p>ESP32 sensor projects that send live readings to a dashboard and a database.</p></div>
+<div><h3>Launch and operations</h3><p>Pricing, adverts, customer support, server care and cutting running costs.</p></div>
+</div></div></section>
+
+<section class="band" id="work"><div class="in">
+<h2>Work you can look into</h2>
+
+<article class="case"><a class="pic" href="https://tinkataxi.com" target="_blank" rel="noopener"><img src="img/site.jpg" alt="Tinka website home page"></a>
+<div><h3>Tinka, a ride and delivery service</h3>
+<p>I founded the company and lead the whole product. The first version grew from a ready-made code base, and I have extended it heavily around how people in Uganda really travel.</p>
+<ul><li>Cars, motorcycles, parcels and scheduled trips</li><li>Mobile money, cash and wallet payments</li><li>Booking by WhatsApp, with no app needed</li><li>Driver face checks, trip codes and an SOS button</li><li>Both apps in seven languages, with calls and chat inside the app</li></ul>
+<p class="t">Flutter, Laravel, Vue, MySQL, Firebase, Google Maps, Linux</p>
+<p class="l"><a href="https://tinkataxi.com" target="_blank" rel="noopener">Website</a><a href="https://play.google.com/store/apps/details?id=com.tinkauser.user" target="_blank" rel="noopener">Google Play</a><a href="https://apps.apple.com/ug/app/tinka-request-a-ride/id6790241422" target="_blank" rel="noopener">App Store</a></p></div></article>
+
+<article class="case" id="dunia"><a class="pic" href="img/dunia.jpg" target="_blank" rel="noopener"><img src="img/dunia.jpg" alt="Dunia online shop home page"><img class="m" src="img/dunia-m.jpg" alt="Dunia on a phone"></a>
+<div><h3>Dunia, an online shop for goods from abroad</h3>
+<p>I started this one from an empty folder: the name, the look, the shop and the system behind it. Customers in Uganda order goods from Dubai, China and the USA at one full price.</p>
+<ul><li>Works out one price with shipping and customs included</li><li>Search, filters, sizes, saved items and gift ideas</li><li>Checkout designed for mobile money, with order tracking</li><li>Owner area for products, orders and a buying list</li><li>Automated tests for prices, orders and privacy</li></ul>
+<p class="t">Laravel, PHP, SQLite, JavaScript. Built and in testing, not yet open to customers.</p>
+<p class="l"><a href="mailto:fahad@tinkataxi.com?subject=Dunia%20walkthrough">Ask me for a walkthrough</a></p></div></article>
+
+<article class="case" id="zawae"><a class="pic" href="img/zawae.jpg" target="_blank" rel="noopener"><img src="img/zawae.jpg" alt="Zawae Wear Hub clothes shop website"><img class="m" src="img/zawae-m.jpg" alt="The same shop on a phone"></a>
+<div><h3>Zawae Wear Hub, a clothes shop</h3>
+<p>A fashion site designed to feel like a boutique and end in a WhatsApp order, which is how many people here prefer to buy.</p>
+<ul><li>Filters by type, size guide and shopping bag</li><li>Sections for weddings, office and Sunday best</li><li>Designed for phones first</li></ul>
+<p class="t">HTML, CSS and JavaScript. Preview version with sample products and stock photos.</p>
+<p class="l"><a href="mailto:fahad@tinkataxi.com?subject=Zawae%20preview">Ask me for the preview</a></p></div></article>
+
+<article class="case"><a class="pic" href="https://github.com/TinkaFahadMartial/medistock" target="_blank" rel="noopener"><img src="img/medistock.jpg" alt="MediStock list of medicines with stock levels"></a>
+<div><h3>MediStock, a pharmacy system</h3>
+<p>Stock, prescriptions, sales and reports for a small pharmacy, with separate access for the owner, pharmacist and cashier.</p>
+<ul><li>Till with cash and mobile money</li><li>Low-stock and expiry warnings</li><li>Automated tests for the main features</li></ul>
+<p class="t">ASP.NET Core, C#, Entity Framework, SQLite. University project.</p></div></article>
+
+<article class="case"><a class="pic" href="https://github.com/TinkaFahadMartial/wattguard" target="_blank" rel="noopener"><img src="img/wattguard.jpg" alt="WattGuard dashboard with live power and appliance chart"></a>
+<div><h3>WattGuard, a home power monitor</h3>
+<p>Homes in Uganda buy electricity in advance, and the lights go off when it runs out. WattGuard counts down the units left and shows which appliance uses the most.</p>
+<ul><li>Live dashboard and top-up warnings</li><li>Recognises appliances from changes in power</li><li>Automated tests for the main features</li></ul>
+<p class="t">ESP32 (simulated), MQTT, Node.js, SQLite, Chart.js. University project.</p></div></article>
+
+<article class="case"><a class="pic" href="https://wokwi.com/projects/480950410010713089" target="_blank" rel="noopener"><img src="img/campus.jpg" alt="Smart campus dashboard showing three rooms"></a>
+<div><h3>Smart Campus Monitor</h3>
+<p>One device tells students if a library area, computer lab or accessible study room is free, using lights, sound, a small screen and a web page.</p>
+<ul><li>Decides on the device itself and saves readings online</li><li>Tested with sensors unplugged, so faults show clearly</li></ul>
+<p class="t">ESP32 (simulated), C++, MQTT, PostgreSQL. University project.</p>
+<p class="l"><a href="https://wokwi.com/projects/480950410010713089" target="_blank" rel="noopener">Run it yourself</a></p></div></article>
+
+</div></section>
+
+<section class="band pale" id="data"><div class="in">
+<h2>Data science and AI</h2>
+<p class="lead">I study Data Science and Artificial Intelligence, and I use it on a live business.</p>
+<div class="two">
+<div><h3><a href="https://github.com/TinkaFahadMartial/used-vehicle-price-prediction-capstone" target="_blank" rel="noopener">Predicting the price of a used car</a></h3>
+<p>I compared regression models on thousands of listings. The best one, a Random Forest, explains 97% of the price differences on cars it had never seen. Engine power and age mattered most.</p>
+<div class="bars" id="chart"></div>
+<p class="t">Share of price differences explained. Python, pandas, scikit-learn, Streamlit. University capstone with Tugume Andrew.</p></div>
+<div><h3>Finding why trips were not completed</h3>
+<p>I went through Tinka's trip records and found that distance to the passenger decides most of it. That finding changed how the app chooses a driver.</p>
+<div class="bars" id="chart2"></div>
+<p class="t">How likely a trip is to be completed, compared with a driver more than 3 km away. SQL on live trip data.</p></div>
+</div>
+<div class="do">
+<div><h3>Machine learning</h3><p>Regression, Random Forest, feature preparation, cross-validation, comparing models and explaining what drives a prediction.</p></div>
+<div><h3>Statistics</h3><p>Hypothesis tests, confidence intervals, correlation, and finding errors and missing values before trusting a result.</p></div>
+<div><h3>Dashboards and reporting</h3><p>SQL, Python charts and live dashboards that show income, demand and problems a business can act on.</p></div>
+<div><h3>Face checks</h3><p>Tinka compares a driver's selfie with their documents, so the person driving is the person who was approved.</p></div>
+<div><h3>Reading number plates</h3><p>AI reads the plate from a car photo and checks it against the driver's details.</p></div>
+<div><h3>Language and support</h3><p>A chat translator for riders and drivers, and an assistant that answers support questions day and night.</p></div>
+</div>
+<h3 class="sub">More of my data and AI work</h3>
+<div class="do">
+<div><h3>Catching identity fraud</h3><p>My research proposal: face matching, document reading and shared account details combined to find drivers who are not who they claim to be.</p></div>
+<div><h3>Clinic waiting times</h3><p>Statistical tests on patient visits showed that waits differ sharply between clinics, and that longer waits go with lower satisfaction.</p></div>
+<div><h3>Mobile money agents</h3><p>I cleaned faulty agent records, separated real high earners from errors, and measured what drives commission.</p></div>
+</div>
+<h3 class="sub">What I have studied</h3>
+<dl class="study"><dt>Programming</dt><dd>Python, R, C#, Java, JavaScript, SQL, advanced object-oriented programming, data structures and algorithms</dd>
+<dt>Data and AI</dt><dd>Data wrangling, analysis and visualisation, statistics, predictive modelling, data ethics</dd>
+<dt>Systems</dt><dd>Databases, operating systems, Internet of Things, microprocessors, 8086 assembly, front-end development</dd>
+<dt>Degree</dt><dd>BSc Data Science and Artificial Intelligence, Cavendish University Uganda, 2025 to present</dd></dl>
+</div></section>
+
+<section class="band"><div class="in"><h2>Brand and adverts for Tinka</h2>
+<div class="ads"><img src="img/ad-christmas.jpg" alt="Tinka Christmas advert"><img src="img/ad-newyear.jpg" alt="Tinka New Year advert"><img src="img/boda.webp" alt="Tinka motorcycle icon"><img src="img/car.webp" alt="Tinka car icon"></div></div></section>
+
+<section class="band go"><div class="in duo"><div><h2>Taking Tinka across the country</h2>
+<p>An app is only the start. I am leading Tinka's growth across Uganda, region by region: field teams who sign up motorcycle riders in person, branded vehicles, television and social media. When I work on your product, I think about how it will win its next thousand customers, not only how it will run.</p></div>
+<img src="img/truck.jpg" alt="Tinka banner on the campaign truck"></div></section>
+
+<section class="band how" id="how"><div class="in"><h2>How I work</h2>
+<div class="do">
+<div><h3>Start with the customer</h3><p>I learn who will use it and what must improve before I build anything. Eight years with real passengers taught me what to ask.</p></div>
+<div><h3>Show progress early</h3><p>You see a working version quickly, give your comments, and we improve it together.</p></div>
+<div><h3>Test, launch and stay</h3><p>I test on real phones, keep backups and look after the product once people are using it.</p></div>
+</div><p class="tools">Everyday tools: Python, SQL, Flutter, Laravel, .NET, Node.js, Linux, Git and Claude Code.</p></div></section>
+
+<section class="band end" id="contact"><div class="in"><h2>Have something stuck, slow or not started?</h2>
+<p>Tell me what you need in a few lines. I am in Uganda (UTC+3) and work with clients anywhere.</p>
+<div class="row"><a class="btn" href="mailto:fahad@tinkataxi.com">fahad@tinkataxi.com</a><a class="btn" href="https://wa.me/256778433762" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/tinka-fahad-b05111403/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/TinkaFahadMartial" target="_blank" rel="noopener">GitHub</a></div></div></section>
+<script>
+const bars=(id,rows)=>document.getElementById(id).innerHTML=rows.map(([n,v,w])=>`<div><span><em style="font-style:normal">${n}</em><em style="font-style:normal">${v}</em></span><i style="width:${w}%"></i></div>`).join('');
+bars('chart',[['Random Forest','97%',97],['Polynomial regression','85%',85],['Multiple linear regression','80%',80],['Car age only','18%',18]]);
+bars('chart2',[['Under 1 km','5 times',100],['1 to 2 km','4 times',80],['2 to 3 km','3 times',62],['Over 3 km','starting point',20]]);
+</script>
+</body>
+</html>
